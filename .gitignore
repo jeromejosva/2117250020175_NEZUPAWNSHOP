@@ -1,0 +1,34 @@
+# Compiled Java & build output
+bin/
+build/
+out/
+target/
+*.class
+*.jar.bak
+
+# Embedded / local JDK or JavaFX SDK folders
+src/oracleJdk-*/
+oracleJdk-*/
+javafx-sdk*/
+*.zip
+*.tar.gz
+
+# Local database credentials & private configuration
+db.properties
+.env
+*.local.properties
+
+# Local database backups containing runtime data
+backup/
+*.bak
+*.tmp
+*.log
+
+# Eclipse / IDE temporary files
+.metadata/
+.recommenders/
+RemoteSystemsTempFiles/
+*.swp
+*~
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Copy this file to db.properties and fill in your local MySQL credentials.
+# Never commit db.properties to GitHub.
+db.url=jdbc:mysql://localhost:3306/pawnshop_db
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD

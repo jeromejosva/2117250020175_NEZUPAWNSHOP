@@ -1,0 +1,49 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="RFIDController"
+      spacing="15"
+      alignment="CENTER"
+      prefWidth="450"
+      prefHeight="400">
+
+    <Label text="RFID MANAGEMENT"
+           style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+    <Separator/>
+
+    <Label text="Register RFID Card"
+           style="-fx-font-size: 18px;"/>
+
+    <TextField fx:id="customerIdField"
+               promptText="Enter Customer ID"/>
+
+    <TextField fx:id="uidField"
+               promptText="Enter RFID UID"/>
+
+    <Button text="Register RFID"
+            onAction="#handleRegister"
+            maxWidth="200"/>
+
+    <Separator/>
+
+    <Label text="Search RFID Card"
+           style="-fx-font-size: 18px;"/>
+
+    <TextField fx:id="searchUidField"
+               promptText="Enter RFID UID to search"/>
+
+    <Button text="Find Customer"
+            onAction="#handleFind"
+            maxWidth="200"/>
+
+    <Label fx:id="resultLabel"
+           text="Customer details will appear here."
+           wrapText="true"/>
+
+</VBox>
