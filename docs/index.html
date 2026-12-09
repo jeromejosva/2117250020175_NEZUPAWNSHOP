@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEZU Pawn Shop Management System — Web Preview</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">NEZU</div>
+                <button class="sidebar-close" id="sidebarClose" aria-label="Close navigation">&times;</button>
+            </div>
+            <p class="sidebar-subtitle">Pawn Shop Management</p>
+            <nav class="sidebar-nav" id="sidebarNav">
+                <button class="nav-btn active" data-page="dashboard">Dashboard</button>
+                <button class="nav-btn" data-page="customers">Customers</button>
+                <button class="nav-btn" data-page="pledges">Pledged Assets</button>
+                <button class="nav-btn" data-page="payments">Payments</button>
+                <button class="nav-btn" data-page="inventory">Asset Inventory</button>
+                <button class="nav-btn" data-page="rfid">RFID Management</button>
+                <button class="nav-btn" data-page="history">RFID Access History</button>
+                <button class="nav-btn" data-page="reports">Reports</button>
+            </nav>
+            <div class="sidebar-footer">
+                <span class="demo-pill">Static GitHub Pages Demo</span>
+                <button class="btn-secondary btn-sm" id="resetDemoBtn" type="button">Reset Demo Data</button>
+            </div>
+        </aside>
+
+        <div class="main-area">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">&#9776;</button>
+                    <h1 class="page-title" id="pageTitle">Dashboard</h1>
+                </div>
+                <div class="topbar-notice">
+                    <span class="notice-badge">Preview Mode</span>
+                    <span class="notice-text">Client-side sample data (MySQL &amp; ESP32 COM5 run in the desktop JavaFX app)</span>
+                </div>
+            </header>
+
+            <main class="content" id="mainContent">
+                <!-- Rendered dynamically by app.js -->
+            </main>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
